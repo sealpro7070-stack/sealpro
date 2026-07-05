@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.pyc
+
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/*.tsbuildinfo
+frontend/node_modules/.tmp/
+
+bank/accounts.db
+bank/states/
+tor_data/
+
+# seal distribution — never commit secrets or generated artifacts
+secrets.bat            # your provider key lives here
+run_backend.bat        # contains your provider key if you edit it
+dist/                  # generated installers
+*.key
+~/.seal/
